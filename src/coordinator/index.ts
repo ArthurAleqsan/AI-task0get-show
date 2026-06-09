@@ -50,7 +50,7 @@ export type CoordinatorOutput = CoordinatorResult | CoordinatorError;
 // Model registry — one source of truth for which model each agent uses
 const AGENT_MODELS = {
   instagramScanner: "claude-haiku-4-5",
-  interestAnalyzer: "claude-3-5-haiku-20241022",
+  interestAnalyzer: "claude-haiku-4-5",
   recommender: "claude-sonnet-4-5",
   streamingAvailability: "claude-haiku-4-5",
 };

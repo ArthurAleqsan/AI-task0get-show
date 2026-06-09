@@ -14,7 +14,7 @@ import {
 } from "../security/index.js";
 import { callLlm, extractJson } from "../utils/llm.js";
 
-export const INTEREST_ANALYZER_MODEL = "claude-3-5-haiku-20241022";
+export const INTEREST_ANALYZER_MODEL = "claude-haiku-4-5";
 
 const SYSTEM_PROMPT = `You are an Interest Analyzer Agent. Your sole task is to analyze \
 sanitized social media profile data and infer a person's interests and preferences.
